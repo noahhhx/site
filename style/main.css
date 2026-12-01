@@ -435,7 +435,6 @@ dl.kv { grid-template-columns: 14ch 1fr; }
 .cv-toolbar p { margin: 0; }
 
 .cv-details { color: var(--ctp-subtext0); }
-.cv-details summary { cursor: pointer; }
 .cv-details label { display: flex; gap: 1ch; margin-top: 0.3em; }
 .cv-details input {
   flex: 1;

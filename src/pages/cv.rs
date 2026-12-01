@@ -50,6 +50,18 @@ pub fn Cv() -> impl IntoView {
     let phone = private_field("cv.phone");
     let email_override = private_field("cv.email");
 
+    // Shift+E toggles the owner-only fields; visitors never see them.
+    let editing = RwSignal::new(false);
+    let toggle = window_event_listener(leptos::ev::keydown, move |ev| {
+        let typing = document()
+            .active_element()
+            .is_some_and(|el| el.tag_name() == "INPUT");
+        if ev.shift_key() && ev.key() == "E" && !typing {
+            editing.update(|e| *e = !*e);
+        }
+    });
+    on_cleanup(move || toggle.remove());
+
     let name = move || {
         let s = surname.with(|s| s.trim().to_owned());
         if s.is_empty() { "Noah".to_owned() } else { format!("Noah {s}") }
@@ -72,12 +84,13 @@ pub fn Cv() -> impl IntoView {
         <Title text="cv · noah"/>
         <div class="cv-toolbar">
             <Prompt command="cat cv.md"/>
-            <details class="cv-details">
-                <summary>"pdf details"</summary>
-                {field_input("surname", surname)}
-                {field_input("phone", phone)}
-                {field_input("email", email_override)}
-            </details>
+            <Show when=move || editing.get()>
+                <div class="cv-details">
+                    {field_input("surname", surname)}
+                    {field_input("phone", phone)}
+                    {field_input("email", email_override)}
+                </div>
+            </Show>
             <button on:click=|_| {
                 let _ = window().print();
             }>"export pdf"</button>
