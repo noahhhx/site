@@ -35,6 +35,9 @@ libraries and reusable components for our solution teams, and customer-facing se
   - Completed the train-the-trainer programme and built training material to help teams adopt AI tooling,
   training 18 people so far.
   - Help introduce AI-DLC into teams' daily workflows.
+  - Work on the development of an internal agent harness, guiding its design from an AI-DLC perspective.
+  - Optimise repositories for agents through verification, focusing on testing and agent-driven QA so agents
+  can verify their own work.
 - Identified the need for, built and rolled out an internal QA automation framework, on my own initiative
   - Delivered alongside my standard responsibilities.
   - Cut manual regression testing on legacy components from months to days.
