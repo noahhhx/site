@@ -441,7 +441,7 @@ dl.kv { grid-template-columns: 14ch 1fr; }
   flex: 1;
   font: inherit;
   color: var(--ctp-text);
-  background: var(--ctp-mantle);
+  background: var(--ctp-surface0);
   border: 1px solid var(--ctp-surface1);
   padding: 0 0.5ch;
 }
