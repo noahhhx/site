@@ -1805,6 +1805,7 @@ dependencies = [
  "pulldown-cmark",
  "tokio",
  "wasm-bindgen",
+ "web-sys",
 ]
 
 [[package]]

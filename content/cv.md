@@ -1,8 +1,3 @@
-# Noah
-
-*Senior Software Engineer & Team Lead · Java / Spring Boot*\
-Email: [noahhh@tuta.com](mailto:noahhh@tuta.com) | GitHub: [https://github.com/noahhhx](https://github.com/noahhhx) | Web: [noahhh.co.uk](https://noahhh.co.uk) | Signal: [@noahhh.01](https://signal.me/#eu/RNtcYdXvy2W9uhWi5Jo9SvJbvdILdwUQf-I18MdAQSYPdVPNvxZFaaP293OIcpr9)
-
 ## Professional Skills
 
 **Languages & Frameworks** - Java, Spring Boot, Spring Ecosystem, JUnit, Testcontainers
